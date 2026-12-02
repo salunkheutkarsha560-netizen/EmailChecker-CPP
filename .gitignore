@@ -1,0 +1,12 @@
+
+# Compiled files
+*.o
+*.exe
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# VS Code settings
+.vscode/
